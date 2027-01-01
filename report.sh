@@ -20,3 +20,5 @@ grep bash /etc/passwd | grep -v -x -F -f ~/scripts/known-users.txt || echo "none
 
 echo "Failed services:"
 systemctl --failed
+
+echo "Report finished"
